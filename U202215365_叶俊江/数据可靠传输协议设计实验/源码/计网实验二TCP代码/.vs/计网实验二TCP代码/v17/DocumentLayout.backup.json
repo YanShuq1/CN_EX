@@ -1,0 +1,258 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\yjj\\source\\repos\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DB3DE250-3CE2-445F-B449-A318175F878E}|\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801.vcxproj|C:\\Users\\yjj\\source\\repos\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\TCPSender.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{DB3DE250-3CE2-445F-B449-A318175F878E}|\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801.vcxproj|solutionrelative:\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\TCPSender.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB3DE250-3CE2-445F-B449-A318175F878E}|\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801.vcxproj|C:\\Users\\yjj\\source\\repos\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\TCPSender.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{DB3DE250-3CE2-445F-B449-A318175F878E}|\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801.vcxproj|solutionrelative:\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\TCPSender.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB3DE250-3CE2-445F-B449-A318175F878E}|\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801.vcxproj|C:\\Users\\yjj\\source\\repos\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\TCPReceiver.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{DB3DE250-3CE2-445F-B449-A318175F878E}|\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801.vcxproj|solutionrelative:\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\TCPReceiver.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB3DE250-3CE2-445F-B449-A318175F878E}|\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801.vcxproj|C:\\Users\\yjj\\source\\repos\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\TCPmain.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{DB3DE250-3CE2-445F-B449-A318175F878E}|\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801.vcxproj|solutionrelative:\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\TCPmain.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB3DE250-3CE2-445F-B449-A318175F878E}|\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801.vcxproj|C:\\Users\\yjj\\source\\repos\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\Tool.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{DB3DE250-3CE2-445F-B449-A318175F878E}|\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801.vcxproj|solutionrelative:\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\Tool.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB3DE250-3CE2-445F-B449-A318175F878E}|\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801.vcxproj|C:\\Users\\yjj\\source\\repos\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\TCPReceiver.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{DB3DE250-3CE2-445F-B449-A318175F878E}|\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801.vcxproj|solutionrelative:\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\TCPReceiver.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB3DE250-3CE2-445F-B449-A318175F878E}|\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801.vcxproj|C:\\Users\\yjj\\source\\repos\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\targetver.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{DB3DE250-3CE2-445F-B449-A318175F878E}|\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801.vcxproj|solutionrelative:\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\targetver.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB3DE250-3CE2-445F-B449-A318175F878E}|\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801.vcxproj|C:\\Users\\yjj\\source\\repos\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\stdafx.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{DB3DE250-3CE2-445F-B449-A318175F878E}|\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801.vcxproj|solutionrelative:\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\stdafx.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB3DE250-3CE2-445F-B449-A318175F878E}|\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801.vcxproj|C:\\Users\\yjj\\source\\repos\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\RdtSender.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{DB3DE250-3CE2-445F-B449-A318175F878E}|\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801.vcxproj|solutionrelative:\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\RdtSender.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB3DE250-3CE2-445F-B449-A318175F878E}|\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801.vcxproj|C:\\Users\\yjj\\source\\repos\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\RdtReceiver.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{DB3DE250-3CE2-445F-B449-A318175F878E}|\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801.vcxproj|solutionrelative:\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\RdtReceiver.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB3DE250-3CE2-445F-B449-A318175F878E}|\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801.vcxproj|C:\\Users\\yjj\\source\\repos\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\RandomEventEnum.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{DB3DE250-3CE2-445F-B449-A318175F878E}|\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801.vcxproj|solutionrelative:\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\RandomEventEnum.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB3DE250-3CE2-445F-B449-A318175F878E}|\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801.vcxproj|C:\\Users\\yjj\\source\\repos\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\NetworkService.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{DB3DE250-3CE2-445F-B449-A318175F878E}|\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801.vcxproj|solutionrelative:\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\NetworkService.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB3DE250-3CE2-445F-B449-A318175F878E}|\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801.vcxproj|C:\\Users\\yjj\\source\\repos\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\Global.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{DB3DE250-3CE2-445F-B449-A318175F878E}|\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801.vcxproj|solutionrelative:\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\Global.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB3DE250-3CE2-445F-B449-A318175F878E}|\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801.vcxproj|C:\\Users\\yjj\\source\\repos\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\DataStructure.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{DB3DE250-3CE2-445F-B449-A318175F878E}|\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801.vcxproj|solutionrelative:\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\DataStructure.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Tool.h",
+              "DocumentMoniker": "C:\\Users\\yjj\\source\\repos\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\Tool.h",
+              "RelativeDocumentMoniker": "\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\Tool.h",
+              "ToolTip": "C:\\Users\\yjj\\source\\repos\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\Tool.h",
+              "RelativeToolTip": "\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\Tool.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-12-22T07:36:58.025Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TCPSender.h",
+              "DocumentMoniker": "C:\\Users\\yjj\\source\\repos\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\TCPSender.h",
+              "RelativeDocumentMoniker": "\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\TCPSender.h",
+              "ToolTip": "C:\\Users\\yjj\\source\\repos\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\TCPSender.h",
+              "RelativeToolTip": "\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\TCPSender.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-12-22T07:36:44.539Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TCPReceiver.h",
+              "DocumentMoniker": "C:\\Users\\yjj\\source\\repos\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\TCPReceiver.h",
+              "RelativeDocumentMoniker": "\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\TCPReceiver.h",
+              "ToolTip": "C:\\Users\\yjj\\source\\repos\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\TCPReceiver.h",
+              "RelativeToolTip": "\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\TCPReceiver.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwIAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-12-22T07:36:43.813Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "targetver.h",
+              "DocumentMoniker": "C:\\Users\\yjj\\source\\repos\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\targetver.h",
+              "RelativeDocumentMoniker": "\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\targetver.h",
+              "ToolTip": "C:\\Users\\yjj\\source\\repos\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\targetver.h",
+              "RelativeToolTip": "\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\targetver.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-12-22T07:36:43.144Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "stdafx.h",
+              "DocumentMoniker": "C:\\Users\\yjj\\source\\repos\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\stdafx.h",
+              "RelativeDocumentMoniker": "\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\stdafx.h",
+              "ToolTip": "C:\\Users\\yjj\\source\\repos\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\stdafx.h",
+              "RelativeToolTip": "\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\stdafx.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-12-22T07:36:39.902Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RdtSender.h",
+              "DocumentMoniker": "C:\\Users\\yjj\\source\\repos\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\RdtSender.h",
+              "RelativeDocumentMoniker": "\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\RdtSender.h",
+              "ToolTip": "C:\\Users\\yjj\\source\\repos\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\RdtSender.h",
+              "RelativeToolTip": "\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\RdtSender.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-12-22T07:36:39.057Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "RandomEventEnum.h",
+              "DocumentMoniker": "C:\\Users\\yjj\\source\\repos\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\RandomEventEnum.h",
+              "RelativeDocumentMoniker": "\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\RandomEventEnum.h",
+              "ToolTip": "C:\\Users\\yjj\\source\\repos\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\RandomEventEnum.h",
+              "RelativeToolTip": "\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\RandomEventEnum.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-12-22T07:36:37.291Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "NetworkService.h",
+              "DocumentMoniker": "C:\\Users\\yjj\\source\\repos\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\NetworkService.h",
+              "RelativeDocumentMoniker": "\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\NetworkService.h",
+              "ToolTip": "C:\\Users\\yjj\\source\\repos\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\NetworkService.h",
+              "RelativeToolTip": "\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\NetworkService.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-12-22T07:36:36.588Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Global.h",
+              "DocumentMoniker": "C:\\Users\\yjj\\source\\repos\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\Global.h",
+              "RelativeDocumentMoniker": "\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\Global.h",
+              "ToolTip": "C:\\Users\\yjj\\source\\repos\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\Global.h",
+              "RelativeToolTip": "\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\Global.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-12-22T07:36:35.316Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "DataStructure.h",
+              "DocumentMoniker": "C:\\Users\\yjj\\source\\repos\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\DataStructure.h",
+              "RelativeDocumentMoniker": "\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\DataStructure.h",
+              "ToolTip": "C:\\Users\\yjj\\source\\repos\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\DataStructure.h",
+              "RelativeToolTip": "\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\DataStructure.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-12-22T07:36:33.816Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RdtReceiver.h",
+              "DocumentMoniker": "C:\\Users\\yjj\\source\\repos\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\RdtReceiver.h",
+              "RelativeDocumentMoniker": "\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\RdtReceiver.h",
+              "ToolTip": "C:\\Users\\yjj\\source\\repos\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\RdtReceiver.h",
+              "RelativeToolTip": "\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\RdtReceiver.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-12-22T07:36:31.343Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TCPSender.cpp",
+              "DocumentMoniker": "C:\\Users\\yjj\\source\\repos\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\TCPSender.cpp",
+              "RelativeDocumentMoniker": "\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\TCPSender.cpp",
+              "ToolTip": "C:\\Users\\yjj\\source\\repos\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\TCPSender.cpp",
+              "RelativeToolTip": "\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\TCPSender.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-12-22T07:36:24.716Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TCPReceiver.cpp",
+              "DocumentMoniker": "C:\\Users\\yjj\\source\\repos\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\TCPReceiver.cpp",
+              "RelativeDocumentMoniker": "\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\TCPReceiver.cpp",
+              "ToolTip": "C:\\Users\\yjj\\source\\repos\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\TCPReceiver.cpp",
+              "RelativeToolTip": "\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\TCPReceiver.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-12-22T07:36:18.057Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TCPmain.cpp",
+              "DocumentMoniker": "C:\\Users\\yjj\\source\\repos\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\TCPmain.cpp",
+              "RelativeDocumentMoniker": "\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\TCPmain.cpp",
+              "ToolTip": "C:\\Users\\yjj\\source\\repos\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\TCPmain.cpp",
+              "RelativeToolTip": "\u8BA1\u7F51\u5B9E\u9A8C\u4E8CTCP\u4EE3\u7801\\TCPmain.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-12-22T07:35:54.458Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
